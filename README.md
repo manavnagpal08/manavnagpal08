@@ -3,7 +3,7 @@
 # MANAV NAGPAL
 ### AI & Flutter Developer · Founder of ScreenerPro
 
-Building intelligent products for real-world problems.
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Building+intelligent+products;AI+%7C+Flutter+%7C+SaaS;Turning+ideas+into+useful+software)](https://github.com/manavnagpal08)
 
 [![GitHub](https://img.shields.io/badge/GitHub-manavnagpal08-181717?style=for-the-badge&logo=github)](https://github.com/manavnagpal08)
 ![Location](https://img.shields.io/badge/Bangalore-India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white)
