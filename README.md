@@ -1,14 +1,13 @@
 <div align="center">
 
 # Manav Nagpal
+### AI & Flutter Developer · Founder of ScreenerPro
 
-**AI & Flutter Developer · Founder of ScreenerPro**  
-Bangalore, India
-
-[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=680&lines=Building+intelligent+products;AI+%7C+Flutter+%7C+SaaS;Turning+ideas+into+useful+software)](https://github.com/manavnagpal08)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22C55E&center=true&vCenter=true&width=760&lines=Building+AI-powered+products;From+computer+vision+to+mobile+apps;Turning+complex+workflows+into+useful+software)](https://github.com/manavnagpal08)
 
 [![GitHub](https://img.shields.io/badge/GitHub-manavnagpal08-181717?style=for-the-badge&logo=github)](https://github.com/manavnagpal08)
-![Open to opportunities](https://img.shields.io/badge/Open_to-Collaboration_%26_Internships-16A34A?style=for-the-badge)
+![Location](https://img.shields.io/badge/Bangalore-India-14532D?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Opportunities](https://img.shields.io/badge/Open_to-Collaboration_%26_Internships-166534?style=for-the-badge)
 
 </div>
 
@@ -16,25 +15,66 @@ Bangalore, India
 
 ## About
 
-I build AI, mobile, and web applications around practical problems. As the founder of **ScreenerPro**, my work spans HR automation, video AI agents, and SaaS—from exploring an idea to building the interfaces and services that support it.
+I'm a developer focused on building products that make complex work easier. My projects span **AI-driven workflows, computer vision, mobile applications, and full-stack systems**. As the founder of ScreenerPro, I am particularly interested in HR automation and practical SaaS products.
 
-**Current interests:** intelligent workflows, computer vision, Flutter applications, and business software.
+I enjoy working across the stack: understanding a problem, designing a useful workflow, building the interface and backend, and iterating on the details that make an application usable.
 
-## Selected projects
+## What I work on
 
-### [ScreenerPro](https://github.com/manavnagpal08/ScreenerPro)
-HR automation and screening, developed as part of my work as founder.  
-`Python` · `HR automation` · `Machine learning`
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI & intelligent workflows
+Computer vision, video analysis, screening workflows, and applications that turn data into decisions.
+
+</td>
+<td width="50%" valign="top">
+
+### Mobile & product development
+Flutter applications and responsive web interfaces designed around real operational needs.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Backend & data
+APIs, application logic, relational data, and integrations that support end-to-end workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### Business software
+HR automation, inventory management, ERP workflows, and SaaS product experimentation.
+
+</td>
+</tr>
+</table>
+
+## Featured projects
 
 ### [Smart Store Intelligence](https://github.com/manavnagpal08/Smart-Store-Intelligence)
-A retail safety and operations project combining computer vision, incident monitoring, a backend API, and a dashboard.  
-`Python` · `YOLO` · `FastAPI` · `React` · `TypeScript`
+A retail safety and operations project that analyzes video, detects operational events, and presents incident information in a dashboard. The project brings computer vision, an API, business validation, and a web interface together in one workflow.
 
-### [Inventory & Sales Management](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) · [Custom ERP for Envirotech](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH)
-Flutter projects exploring inventory, sales, and business management workflows.  
-`Dart` · `Flutter`
+`Python` · `YOLO` · `OpenCV` · `FastAPI` · `React` · `TypeScript` · `Java`
 
-## Skills & tools
+### [RELAY — The Blanket Run](https://github.com/manavnagpal08/blanket-run)
+A hackathon demonstration that helps volunteer coordinators prioritize shelter needs and track donated supplies, pickups, and deliveries. It explores inventory reservations and changing needs; the project describes its current limitations in its README.
+
+`TypeScript` · `Next.js` · `React` · `AWS` · `DynamoDB`
+
+### [ScreenerPro](https://github.com/manavnagpal08/ScreenerPro)
+HR automation and screening, developed as part of my work as founder. The repository includes screening, job-description, and analytics components.
+
+`Python` · `HR automation` · `Machine learning`
+
+### More work
+
+- [**Inventory & Sales Management**](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) — a Flutter project exploring inventory and sales workflows.
+- [**Custom ERP for Envirotech**](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH) — a Flutter-based business management project.
+
+## Technology
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -43,27 +83,28 @@ Flutter projects exploring inventory, sales, and business management workflows.
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Frameworks & AI**  
+**Frameworks, AI & data**  
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-
-**Data**  
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-## Activity
+## Explore my work
+
+Browse my [repositories](https://github.com/manavnagpal08?tab=repositories) for code and project documentation. My contribution graph includes generated placeholder commits alongside other activity.
 
 [![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&theme=github-compact&hide_border=true)](https://github.com/manavnagpal08?tab=overview)
-
-Explore my [repositories](https://github.com/manavnagpal08?tab=repositories) and [contribution history](https://github.com/manavnagpal08#contribution-activity).
 
 ---
 
 <div align="center">
 
-Open to collaborations and internships. **[Connect on GitHub](https://github.com/manavnagpal08)**
+**Open to collaborations and internships.**  
+[Connect with me on GitHub](https://github.com/manavnagpal08)
 
 </div>
