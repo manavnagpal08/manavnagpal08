@@ -1,28 +1,40 @@
 <div align="center">
 
-# Hi, I'm Manav Nagpal 👋
+# Manav Nagpal
 
-### AI & Flutter Developer · Founder of ScreenerPro
+**AI & Flutter Developer · Founder of ScreenerPro**  
+Bangalore, India
 
-[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Building+intelligent+products;AI+%7C+Flutter+%7C+SaaS;Turning+ideas+into+useful+software)](https://github.com/manavnagpal08)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=680&lines=Building+intelligent+products;AI+%7C+Flutter+%7C+SaaS;Turning+ideas+into+useful+software)](https://github.com/manavnagpal08)
 
 [![GitHub](https://img.shields.io/badge/GitHub-manavnagpal08-181717?style=for-the-badge&logo=github)](https://github.com/manavnagpal08)
-![Location](https://img.shields.io/badge/Bangalore-India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Opportunities](https://img.shields.io/badge/Open_to-Collaboration_%26_Internships-16A34A?style=for-the-badge)
+![Open to opportunities](https://img.shields.io/badge/Open_to-Collaboration_%26_Internships-16A34A?style=for-the-badge)
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## About
 
-I build AI, mobile, and web applications that turn practical problems into useful products. As the founder of **ScreenerPro**, I work across HR automation, video AI agents, and SaaS—from exploring an idea to building the application around it.
+I build AI, mobile, and web applications around practical problems. As the founder of **ScreenerPro**, my work spans HR automation, video AI agents, and SaaS—from exploring an idea to building the interfaces and services that support it.
 
-- 🔭 **Building:** AI-powered workflows and business software
-- 📱 **Working across:** Flutter apps, web interfaces, and backend APIs
-- 🤝 **Open to:** collaborations and internship opportunities
+**Current interests:** intelligent workflows, computer vision, Flutter applications, and business software.
 
-## 🛠️ Tech stack
+## Selected projects
+
+### [ScreenerPro](https://github.com/manavnagpal08/ScreenerPro)
+HR automation and screening, developed as part of my work as founder.  
+`Python` · `HR automation` · `Machine learning`
+
+### [Smart Store Intelligence](https://github.com/manavnagpal08/Smart-Store-Intelligence)
+A retail safety and operations project combining computer vision, incident monitoring, a backend API, and a dashboard.  
+`Python` · `YOLO` · `FastAPI` · `React` · `TypeScript`
+
+### [Inventory & Sales Management](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) · [Custom ERP for Envirotech](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH)
+Flutter projects exploring inventory, sales, and business management workflows.  
+`Dart` · `Flutter`
+
+## Skills & tools
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -42,31 +54,16 @@ I build AI, mobile, and web applications that turn practical problems into usefu
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-## 🚀 Selected projects
+## Activity
 
-### [ScreenerPro](https://github.com/manavnagpal08/ScreenerPro)
-HR automation and screening, developed as part of my work as founder.  
-`Python` · `HR automation` · `Machine learning`
+[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&theme=github-compact&hide_border=true)](https://github.com/manavnagpal08?tab=overview)
 
-### [Smart Store Intelligence](https://github.com/manavnagpal08/Smart-Store-Intelligence)
-A retail safety and operations project combining computer vision, incident monitoring, a backend API, and a dashboard.  
-`Python` · `YOLO` · `FastAPI` · `React` · `TypeScript`
-
-### [Inventory & Sales Management](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) · [Custom ERP for Envirotech](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH)
-Flutter projects exploring inventory, sales, and business management workflows.  
-`Dart` · `Flutter`
-
-## 📈 Contribution activity
-
-[![Manav's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&theme=github-compact&hide_border=true)](https://github.com/manavnagpal08?tab=overview)
-
-Explore my [repositories](https://github.com/manavnagpal08?tab=repositories) and [contribution history](https://github.com/manavnagpal08#contribution-activity) to see more of my work.
+Explore my [repositories](https://github.com/manavnagpal08?tab=repositories) and [contribution history](https://github.com/manavnagpal08#contribution-activity).
 
 ---
+
 <div align="center">
 
-**Have an interesting idea? Let's build something useful together.**
-
-[Connect on GitHub](https://github.com/manavnagpal08)
+Open to collaborations and internships. **[Connect on GitHub](https://github.com/manavnagpal08)**
 
 </div>
