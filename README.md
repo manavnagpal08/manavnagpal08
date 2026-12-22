@@ -1,27 +1,55 @@
-# Hi, I'm Manav Nagpal
+<div align="center">
 
-**AI & Flutter developer · Founder of ScreenerPro · Bangalore, India**
+# MANAV NAGPAL
+### AI & Flutter Developer · Founder of ScreenerPro
 
-I build software across AI, mobile, and web, with a focus on HR automation, video AI agents, and SaaS products. I enjoy turning practical problems into useful applications, from computer vision systems to business management tools.
+Building intelligent products for real-world problems.
 
-## What I work with
+[![GitHub](https://img.shields.io/badge/GitHub-manavnagpal08-181717?style=for-the-badge&logo=github)](https://github.com/manavnagpal08)
+![Location](https://img.shields.io/badge/Bangalore-India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Open to opportunities](https://img.shields.io/badge/Open_to-Collaboration_%26_Internships-16A34A?style=for-the-badge)
 
-- **Languages:** Python, TypeScript, JavaScript, Dart, Java
-- **Mobile & web:** Flutter, React
-- **AI & backend:** computer vision, OpenCV, YOLO, FastAPI, REST APIs
-- **Data:** MySQL, SQLite
+</div>
 
-## Selected projects
+---
 
-- [**ScreenerPro**](https://github.com/manavnagpal08/ScreenerPro) — HR automation and screening, developed as part of my work as founder.
-- [**Smart Store Intelligence**](https://github.com/manavnagpal08/Smart-Store-Intelligence) — a retail safety and operations project combining computer vision, a FastAPI backend, and a React dashboard.
-- [**Inventory and Sales Management System**](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) — a Flutter project for inventory and sales management.
-- [**Custom ERP for Envirotech**](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH) — a Flutter-based ERP project.
+## About me
 
-## Contributions
+I build AI, mobile, and web applications with a focus on **HR automation, video AI agents, and SaaS**. As the founder of ScreenerPro, I enjoy turning practical problems into useful products—from computer vision systems to business management tools.
 
-I build and iterate across AI, mobile, and business software. Explore my [repositories](https://github.com/manavnagpal08?tab=repositories) and [contribution activity](https://github.com/manavnagpal08#contribution-activity) for my latest work and commit history.
+## Skills & tools
 
-## Connect
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-I'm open to collaborations and internship opportunities. Connect with me here on [GitHub](https://github.com/manavnagpal08).
+## Selected work
+
+| Project | What it explores |
+| :--- | :--- |
+| [**ScreenerPro**](https://github.com/manavnagpal08/ScreenerPro) | HR automation and screening, developed as part of my work as founder. |
+| [**Smart Store Intelligence**](https://github.com/manavnagpal08/Smart-Store-Intelligence) | Computer vision for retail safety and operations, with a FastAPI backend and React dashboard. |
+| [**Inventory & Sales Management**](https://github.com/manavnagpal08/Inventory-and-Sales-Management-System) | A Flutter project for inventory and sales management. |
+| [**Custom ERP for Envirotech**](https://github.com/manavnagpal08/CUSTOM-ERP-FOR-ENVIROTECH) | A Flutter-based ERP project. |
+
+## Contribution activity
+
+[![Manav's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&theme=github-compact&hide_border=true)](https://github.com/manavnagpal08?tab=overview)
+
+Explore my [repositories](https://github.com/manavnagpal08?tab=repositories) and [contribution history](https://github.com/manavnagpal08#contribution-activity) for the latest work.
+
+---
+<div align="center">
+
+**Open to collaborations and internships.** Let's build something useful.
+
+</div>
