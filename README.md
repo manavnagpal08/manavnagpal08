@@ -127,6 +127,10 @@ An HR automation and screening product with job-description workflows, screening
 ## A year of work
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/manavnagpal08/manavnagpal08/main/assets/year-of-work.svg" width="100%" alt="An animated night city representing Manav's year of AI, Flutter, computer vision, and SaaS work" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&bg_color=0d1117&color=86efac&line=22c55e&point=f0fdf4&area=true&hide_border=true" width="100%" alt="Manav's GitHub contribution activity graph" />
 </p>
 
