@@ -126,9 +126,12 @@ An HR automation and screening product with job-description workflows, screening
 
 ## A year of work
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/manavnagpal08/manavnagpal08/main/assets/year-of-work.svg" width="100%" alt="An animated night city representing Manav's year of AI, Flutter, computer vision, and SaaS work" />
-</p>
+<picture>
+  <source srcset="https://raw.githubusercontent.com/manavnagpal08/manavnagpal08/city-film/city.avif" type="image/avif">
+  <img src="https://raw.githubusercontent.com/manavnagpal08/manavnagpal08/city-film/city.webp" width="100%" alt="A 3D animated night city built from Manav's recent GitHub contributions. Buildings represent days of work, and their green glow represents contribution intensity." />
+</picture>
+
+<sub>Each building represents a day of work. Its height and green glow reflect that day's contribution activity. The city film is rendered from GitHub contribution data by the profile repository's scheduled workflow.</sub>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=manavnagpal08&bg_color=0d1117&color=86efac&line=22c55e&point=f0fdf4&area=true&hide_border=true" width="100%" alt="Manav's GitHub contribution activity graph" />
